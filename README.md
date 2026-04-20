@@ -24,8 +24,12 @@ The software is built with scalability and modularity in mind, following **SOLID
 
 ---
 
-### How to Run (Simulation/Hardware)
-*(Buraya projenin nasıl çalıştırılacağına dair 1-2 satırlık teknik komut veya gereksinim ekleyebilirsin, örneğin:)*
-1. Clone the repository.
-2. Install dependencies: `pip install -r requirements.txt`
-3. Run the main controller: `python main.py`
+### 📖 Project Status & Documentation
+Currently, this repository is dedicated to the research, architectural design, and project proposals of the Micro-Tunnel System. The physical hardware assembly and executable software phases are still in the conceptual/design stage. 
+
+To explore the theoretical framework and engineering details:
+1. Open the project proposal documents (PDF/Word files) located in the repository.
+2. Review the **System Architecture** section to understand how GPR and INS sensor data are fused.
+3. Examine the conceptual diagrams detailing the autonomous navigation and AI decision-making processes.
+
+*Contributions, feedback, and architectural discussions are highly welcome!*
